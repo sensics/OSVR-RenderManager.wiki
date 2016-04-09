@@ -9,3 +9,4 @@ Updated Apr 9, 2016
 * Camera-based screen-to-angle calibration routine for distortion meshes.
 * Add Unreal-specific matrix generation (issue 55)
 
+See also the [Help Wanted in OSVR Core](https://github.com/OSVR/OSVR-Core/wiki/Help-Wanted)
